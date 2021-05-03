@@ -9,7 +9,9 @@ The SDLC Password Manager is a web-based application written in Javascript that 
 
 # Contact Us
 Joseph Palma
+
 Andrew Yagin
+
 Simplicio Javellana-Samonte
 
 # User Guide
