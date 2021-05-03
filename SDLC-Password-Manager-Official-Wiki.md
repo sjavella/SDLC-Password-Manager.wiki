@@ -4,15 +4,15 @@ Welcome to the SDLC-Password-Manager wiki!
 
 SDLC Password Manager Home Page
 
-![](https://i.imgur.com/A6z0QTk.png)
+![](https://imgur.com/a/lmSEeXH)
 The SDLC Password Manager is a web-based application written in Javascript that allows users to store multiple passwords into one database. These passwords are encrypted to protect user information and can only be accessed through your login. All passwords stored on the password manager can be edited or deleted at any time. This is a good program to use if you want to keep all your passwords in one centralized area but have it protected.
 
 # Contact Us
-Joseph Palma
+Joseph Palma jp61@hawaii.edu
 
-Andrew Yagin
+Andrew Yagin andyag@hawaii.edu
 
-Simplicio Javellana-Samonte
+Simplicio Javellana-Samonte sjavella@hawaii.edu
 
 # User Guide
 ## Step-by-step guide of how to use the SDLC Password Manager
