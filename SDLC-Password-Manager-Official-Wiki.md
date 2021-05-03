@@ -41,7 +41,7 @@ These passwords are encrypted through the cryptr module.
 
 On this page, you also have the option to decrypt and delete any entries by clicking on the respective buttons.
 
-5. Clicking on the "Decrypt" button will decrypt the password that was added to the password manager and reveal it to the user.
+5. Clicking on the "Decrypt" button will decrypt the password that was added to the password manager and reveal it to the user. After 10 seconds the password manager will automatically re-encrypt the the password.
 
 ![](https://i.imgur.com/eCSADwp.png)
 
